@@ -1,6 +1,6 @@
-# Nutrition Guides
+# Customer tools and nutrition guides
 
-Menu nutrition guides (calories, macros, allergens, diets and ingredients).
+Public landing page for Revel Kitchen and Motor Town Pizza customers: https://siguy37.github.io/nutrition-guides/
 
 - [Revel Kitchen Nutrition Guide](Revel-Kitchen-Nutrition-Guide.pdf)
 - [Motor Town Pizza Nutrition Guide](Motor-Town-Pizza-Nutrition-Guide.pdf)
